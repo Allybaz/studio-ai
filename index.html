@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudioAI</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              // Apple Design System Colors
+              'apple-blue': '#007AFF',
+              'apple-blue-dark': '#0051D5',
+              'apple-purple': '#5856D6',
+              'apple-pink': '#FF2D92',
+              'apple-orange': '#FF9500',
+              'apple-green': '#34C759',
+              'apple-red': '#FF3B30',
+              'apple-yellow': '#FFCC00',
+              'apple-indigo': '#5AC8FA',
+              'apple-teal': '#64D2FF',
+              'apple-mint': '#00C7BE',
+              'apple-cyan': '#32D74B',
+              'apple-brown': '#AC8E68',
+              'apple-gray': {
+                50: '#F2F2F7',
+                100: '#E5E5EA',
+                200: '#D1D1D6',
+                300: '#C7C7CC',
+                400: '#AEAEB2',
+                500: '#8E8E93',
+                600: '#636366',
+                700: '#48484A',
+                800: '#3A3A3C',
+                900: '#2C2C2E',
+                950: '#1C1C1E'
+              }
+            },
+            fontFamily: {
+              'sf': ['-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Helvetica', 'Arial', 'sans-serif'],
+            },
+            fontSize: {
+              'large-title': ['34px', { lineHeight: '1.2', letterSpacing: '-0.022em' }],
+              'title-1': ['28px', { lineHeight: '1.2', letterSpacing: '-0.022em' }],
+              'title-2': ['22px', { lineHeight: '1.2', letterSpacing: '-0.022em' }],
+              'title-3': ['20px', { lineHeight: '1.2', letterSpacing: '-0.022em' }],
+              'headline': ['17px', { lineHeight: '1.47', letterSpacing: '-0.022em' }],
+              'body': ['17px', { lineHeight: '1.47', letterSpacing: '-0.022em' }],
+              'callout': ['16px', { lineHeight: '1.47', letterSpacing: '-0.022em' }],
+              'subhead': ['15px', { lineHeight: '1.47', letterSpacing: '-0.022em' }],
+              'footnote': ['13px', { lineHeight: '1.47', letterSpacing: '-0.022em' }],
+              'caption-1': ['12px', { lineHeight: '1.47', letterSpacing: '-0.022em' }],
+              'caption-2': ['11px', { lineHeight: '1.47', letterSpacing: '-0.022em' }],
+            },
+            spacing: {
+              'xs': '4px',
+              'sm': '8px',
+              'md': '16px',
+              'lg': '24px',
+              'xl': '32px',
+              '2xl': '48px',
+              '3xl': '64px',
+            },
+            borderRadius: {
+              'sm': '6px',
+              'md': '10px',
+              'lg': '16px',
+              'xl': '20px',
+              '2xl': '28px',
+            },
+            boxShadow: {
+              'apple-sm': '0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24)',
+              'apple-md': '0 3px 6px rgba(0, 0, 0, 0.16), 0 3px 6px rgba(0, 0, 0, 0.23)',
+              'apple-lg': '0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23)',
+              'apple-xl': '0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22)',
+            },
+            backdropBlur: {
+              'apple': '20px',
+            },
+            animation: {
+              'apple-fade': 'appleFade 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+              'apple-scale': 'appleScale 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+              'apple-slide': 'appleSlide 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+            },
+            keyframes: {
+              appleFade: {
+                '0%': { opacity: '0' },
+                '100%': { opacity: '1' },
+              },
+              appleScale: {
+                '0%': { transform: 'scale(0.95)', opacity: '0' },
+                '100%': { transform: 'scale(1)', opacity: '1' },
+              },
+              appleSlide: {
+                '0%': { transform: 'translateY(10px)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              },
+            },
+          },
+        },
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
